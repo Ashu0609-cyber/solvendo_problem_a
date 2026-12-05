@@ -1,0 +1,27 @@
+# Original input datasets & answer keys (never upload)
+register_a.csv
+register_b.csv
+sample_key.csv
+check_format.py
+
+# Local reports & temporary test outputs
+final_submission_report.md
+matches_*.csv
+*_out.txt
+*.log
+*.tmp
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
